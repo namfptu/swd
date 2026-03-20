@@ -1,0 +1,48 @@
+@model SWD392_OnlineIngredientSystem.Models.Ingredient
+
+@{
+    ViewData["Title"] = "Thêm nguyên liệu";
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>@ViewData["Title"]</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container my-4" style="max-width:600px;">
+    <h2>Thêm nguyên liệu mới</h2>
+    <form asp-action="Create" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label class="form-label">Tên</label>
+            <input name="Name" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Mô tả</label>
+            <textarea name="Description" class="form-control" rows="3"></textarea>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Giá (VNĐ)</label>
+            <input name="Price" type="number" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Số lượng</label>
+            <input name="Quantity" type="number" class="form-control" value="0" />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Danh mục</label>
+            <select name="Categoryid" class="form-select" asp-items="@ViewBag.Categories">
+                <option value="">-- Chọn danh mục --</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Ảnh</label>
+            <input name="imageFile" type="file" class="form-control" accept="image/*" />
+        </div>
+        <button type="submit" class="btn btn-success">Lưu</button>
+        <a asp-action="Index" class="btn btn-secondary ms-2">Hủy</a>
+    </form>
+</div>
+</body>
+</html>

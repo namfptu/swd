@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\SWD392_OnlineIngredientSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|g:\\swd392_onlineingredientsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|g:\\swd392_onlineingredientsystem\\controllers\\ingredientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|solutionrelative:controllers\\ingredientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|g:\\swd392_onlineingredientsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|g:\\swd392_onlineingredientsystem\\views\\ingredient\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|solutionrelative:views\\ingredient\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|g:\\swd392_onlineingredientsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|g:\\swd392_onlineingredientsystem\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|solutionrelative:views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|g:\\swd392_onlineingredientsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|g:\\swd392_onlineingredientsystem\\swd392_onlineingredientsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5464B0A5-0BAB-4E22-90DD-25417C00D7ED}|SWD392_OnlineIngredientSystem.csproj|solutionrelative:swd392_onlineingredientsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IngredientController.cs",
+              "DocumentMoniker": "G:\\SWD392_OnlineIngredientSystem\\Controllers\\IngredientController.cs",
+              "RelativeDocumentMoniker": "Controllers\\IngredientController.cs",
+              "ToolTip": "G:\\SWD392_OnlineIngredientSystem\\Controllers\\IngredientController.cs",
+              "RelativeToolTip": "Controllers\\IngredientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T09:42:30.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "G:\\SWD392_OnlineIngredientSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "G:\\SWD392_OnlineIngredientSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T09:42:20.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "G:\\SWD392_OnlineIngredientSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "G:\\SWD392_OnlineIngredientSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T09:42:08.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\SWD392_OnlineIngredientSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "G:\\SWD392_OnlineIngredientSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T09:41:15.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\SWD392_OnlineIngredientSystem\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Index.cshtml",
+              "ToolTip": "G:\\SWD392_OnlineIngredientSystem\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T02:37:14.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\SWD392_OnlineIngredientSystem\\Views\\Ingredient\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ingredient\\Index.cshtml",
+              "ToolTip": "G:\\SWD392_OnlineIngredientSystem\\Views\\Ingredient\\Index.cshtml",
+              "RelativeToolTip": "Views\\Ingredient\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T02:35:40.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\SWD392_OnlineIngredientSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "G:\\SWD392_OnlineIngredientSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-19T16:05:26.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SWD392_OnlineIngredientSystem.csproj",
+              "DocumentMoniker": "G:\\SWD392_OnlineIngredientSystem\\SWD392_OnlineIngredientSystem.csproj",
+              "RelativeDocumentMoniker": "SWD392_OnlineIngredientSystem.csproj",
+              "ToolTip": "G:\\SWD392_OnlineIngredientSystem\\SWD392_OnlineIngredientSystem.csproj",
+              "RelativeToolTip": "SWD392_OnlineIngredientSystem.csproj",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-19T15:34:46.235Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
